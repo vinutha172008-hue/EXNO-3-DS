@@ -178,5 +178,5 @@ Finally, the encoded dataset is successfully saved as titanic_encoded.csv for fu
 
 # RESULT:
      
-
+Thus, Feature Encoding techniques and Feature Transformation methods were successfully performed 
        
